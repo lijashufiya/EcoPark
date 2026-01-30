@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#ADD8E6"
+
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tambah Transaksi Baru Kamu Ya"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#2D3A2D"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etNama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nama Transaksi (ex: Gaji, Jajan)"
+        android:textColorHint="#000000"
+        android:inputType="text"
+        android:textColor="#2D3A2D"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/etNominal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nominal (Angka saja)"
+        android:inputType="number"
+        android:textColorHint="#000000"
+        android:textColor="#2D3A2D"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jenis Transaksi:"
+        android:textSize="14sp"
+        android:textColor="#000000"
+        android:layout_marginBottom="4dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgJenis"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/rbMasuk"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pemasukan"
+            android:textColor="#2D3A2D"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/rbKeluar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:textColor="#2D3A2D"
+            android:text="Pengeluaran" />
+    </RadioGroup>
+
+</LinearLayout>
